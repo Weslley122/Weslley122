@@ -31,7 +31,7 @@ Tenho disposição para aprender, assumir responsabilidades e contribuir com o q
 
 ## 🛠️ Tech Stack
 
-[![Skills](https://skillicons.dev/icons?i=java,spring,cs,angular,react,postgres&perline=6)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,mysql,postgres,aws,html,css&perline=6)](https://skillicons.dev)
 
 ---
 
