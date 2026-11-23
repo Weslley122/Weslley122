@@ -8,7 +8,7 @@
 ## Oi! Eu sou o Weslley 👋
 
 🎓 **Estudante de Análise e Desenvolvimento de Sistemas · Anhanguera**
-💻 **Fullstack developer | Java, Springboot, AWS, Angular, React, Javacsript, SQL | Automação, APIs, IA Aplicada.**
+💻 **Desenvolvedor Full Stack | Java · Spring Boot · React · Angular · SQL · AWS | APIs | Crio sistemas web de pedidos e delivery para pequenos negócios**
 
 ---
 
