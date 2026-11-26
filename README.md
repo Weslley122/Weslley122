@@ -12,15 +12,6 @@
 
 ---
 
-## 🚀 Projetos
-
-| 🛒 Site para Mercado Local |
-|---|
-| ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Foco:** Interface e experiência do usuário. Estruturação das páginas, desenvolvimento da interface, organização da apresentação dos produtos e implementação de interações para melhorar a navegação. Projeto desenvolvido de forma independente, como freelancer, desde o layout até as funcionalidades. |
-
----
-
 ## 🧭 Minha jornada
 
 Estou em busca da minha **primeira oportunidade de estágio ou vaga Júnior** na área de tecnologia, com foco em **desenvolvimento Full Stack**. Meu objetivo é transformar ideias em aplicações funcionais, organizadas e intuitivas.
