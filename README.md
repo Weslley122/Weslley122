@@ -1,6 +1,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/weslleyvinicius122)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Weslley122)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:weslley.lekinho122@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:weslley.viniciuss122@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5591986192366)
 
 ---
@@ -22,7 +22,7 @@ Tenho disposição para aprender, assumir responsabilidades e contribuir com o q
 
 ## 🛠️ Tech Stack
 
-[![Skills](https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,mysql,postgres,aws,html,css&perline=6)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,mysql,postgres,aws&perline=9)](https://skillicons.dev)
 
 ---
 
