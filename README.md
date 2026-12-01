@@ -8,15 +8,26 @@
 ## Oi! Eu sou o Weslley 👋
 
 🎓 **Estudante de Análise e Desenvolvimento de Sistemas · Anhanguera**
+🎓 **Inicando Engenharia de Software · Anhanguera**
+
 💻 **Desenvolvedor Full Stack | Java · Spring Boot · React · Angular · SQL · AWS | APIs | Crio sistemas web de pedidos e delivery para pequenos negócios**
 
 ---
 
 ## 🧭 Minha jornada
 
-Estou em busca da minha **primeira oportunidade de estágio ou vaga Júnior** na área de tecnologia, com foco em **desenvolvimento Full Stack**. Meu objetivo é transformar ideias em aplicações funcionais, organizadas e intuitivas.
-
-Tenho disposição para aprender, assumir responsabilidades e contribuir com o que já sei, enquanto continuo evoluindo ao lado de uma equipe experiente.
+Hoje curso Análise e Desenvolvimento de Sistemas na Anhanguera e uso esse tempo construindo projetos completos, do banco de dados à interface.
+ 
+O que já entreguei:
+ • Site para um mercado local, feito do zero com React e JavaScript.
+ • Meio a Meio, app de delivery no estilo iFood: API REST em Java com Spring Boot, front-end em React e uma 
+Versão em Angular. Tem catálogo por categorias, carrinho com regra de frete e painel para o lojista acompanhar os pedidos. O código está aberto no GitHub.
+ 
+Stack: Java, Spring Boot, JavaScript, TypeScript, React, Angular, PostgreSQL, MySQL, APIs REST e Git/GitHub. Também concluí um curso de AWS.
+ 
+Como trabalho: começo entendendo a regra do negócio antes de escrever código, organizo componentes e camadas pensando em quem vai dar manutenção depois e leio documentação técnica em inglês.
+ 
+Procuro estágio ou vaga júnior remota como desenvolvedor Full Stack, front-end ou back-end, em um time onde eu possa entregar desde cedo e aprender com quem tem mais experiência.
 
 ---
 
