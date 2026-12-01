@@ -19,6 +19,7 @@
 Hoje curso Análise e Desenvolvimento de Sistemas na Anhanguera e uso esse tempo construindo projetos completos, do banco de dados à interface.
  
 O que já entreguei:
+
  • Site para um mercado local, feito do zero com React e JavaScript.
  
  • Meio a Meio, app de delivery no estilo iFood: API REST em Java com Spring Boot, front-end em React e uma 
