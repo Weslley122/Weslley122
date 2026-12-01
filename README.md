@@ -20,10 +20,9 @@ Hoje curso Análise e Desenvolvimento de Sistemas na Anhanguera e uso esse tempo
  
 O que já entreguei:
  • Site para um mercado local, feito do zero com React e JavaScript.
+ 
  • Meio a Meio, app de delivery no estilo iFood: API REST em Java com Spring Boot, front-end em React e uma 
 Versão em Angular. Tem catálogo por categorias, carrinho com regra de frete e painel para o lojista acompanhar os pedidos. O código está aberto no GitHub.
- 
-Stack: Java, Spring Boot, JavaScript, TypeScript, React, Angular, PostgreSQL, MySQL, APIs REST e Git/GitHub. Também concluí um curso de AWS.
  
 Como trabalho: começo entendendo a regra do negócio antes de escrever código, organizo componentes e camadas pensando em quem vai dar manutenção depois e leio documentação técnica em inglês.
  
